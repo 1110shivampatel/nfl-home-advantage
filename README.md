@@ -44,3 +44,4 @@ python src/build_dashboard.py        # builds dashboard/index.html from the data
 - `src/build_dashboard.py` — builds the dashboard page from the data
 - `dashboard/index.html` — the dashboard (open in a browser, no server needed)
 - `images/home-win-pct-1999-2025.png` — the chart
+- `images/dashboard-preview.png` — screenshot of the full dashboard
